@@ -1,4 +1,4 @@
-# Trial checks in SQL
+# Trial Data Checks in SQL
 
 When a clinical trial finishes, somebody has to go through the records and find everything that looks wrong before anyone is allowed to analyse them. A blood pressure that was left blank, a side effect that ended before it started, a patient who got the wrong dose for their group. Then they write to the hospital and ask about each one.
 
