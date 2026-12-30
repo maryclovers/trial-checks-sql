@@ -55,4 +55,4 @@ git clone https://github.com/maryclovers/trial-data-checks ../trial-data-checks
 python compare_with_python.py
 ```
 
-Built by Clovers Akitoye with AI-assisted development. The data is the [CDISC](https://www.cdisc.org) pilot study, a public practice dataset from a trial of a xanomeline skin patch for Alzheimer's disease. I download one fixed version from the copy that [PHUSE](https://github.com/phuse-org/phuse-scripts) hosts under the MIT licence, and it is not stored in here.
+Built by Clovers Akitoye. The data is the [CDISC](https://www.cdisc.org) pilot study, a public practice dataset from a trial of a xanomeline skin patch for Alzheimer's disease. I download one fixed version from the copy that [PHUSE](https://github.com/phuse-org/phuse-scripts) hosts under the MIT licence, and it is not stored in here.
